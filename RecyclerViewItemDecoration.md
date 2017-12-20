@@ -37,12 +37,12 @@ It has two modes support by the LayoutManager of RecyclerView.
 
 ## GridLayout
 
-### Controll the border of Grid
+### Control the borders of Grid
 * gridLeftVisible(boolean visible) -- Set if need to show left border
 * gridTopVisible(boolean visible) -- Set if need to show top border
 * gridRightVisible(boolean visible) -- Set if need to show right border
 * gridBottomVisible(boolean visible) -- Set if need to show bottom border
 
-### Controll the spacing when not use drawableID attribute
+### Control the spacing when not use drawableID attribute
 * gridHorizontalSpacing(int padding) -- Set the horizontalSpacing
 * gridVerticalSpacing(int padding) -- Set the VerticalSpacing
