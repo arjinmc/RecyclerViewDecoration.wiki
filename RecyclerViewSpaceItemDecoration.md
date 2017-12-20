@@ -1,0 +1,1 @@
+It's a child class extends RecyclerViewItemDecoration. It just only use for spacing without any drawable.
