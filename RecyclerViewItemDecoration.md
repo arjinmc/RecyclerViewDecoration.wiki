@@ -43,6 +43,6 @@ It has two modes support by the LayoutManager of RecyclerView.
 * gridRightVisible(boolean visible) -- Set if need to show right border
 * gridBottomVisible(boolean visible) -- Set if need to show bottom border
 
-### controll the spacing when not use drawableID attribute
+### Controll the spacing when not use drawableID attribute
 * gridHorizontalSpacing(int padding) -- Set the horizontalSpacing
 * gridVerticalSpacing(int padding) -- Set the VerticalSpacing
