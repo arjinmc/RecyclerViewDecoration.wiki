@@ -35,6 +35,9 @@ It has two modes support by the LayoutManager of RecyclerView.
 * firstLineVisible(boolean visible) -- Set if the top of the first item to show a ItemDecoration
 * lastLineVisible(boolean visible) -- Set if the bottom of the last item to show a ItemDecoration
 
+### ignoreType
+* ignoreTypes(int[])  -- Set the viewTypes of RecyclerView which won't draw a ItemDecoration
+
 ## GridLayout
 
 ### Control the borders of Grid
