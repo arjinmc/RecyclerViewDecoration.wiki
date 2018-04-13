@@ -11,6 +11,7 @@ RecyclerViewSpaceItemDecoration.Builder(context).create()
 
 ###  margin(int margin)
 to <strong>LinearLayout</strong>: control the horizontal or vertical spacing. 控制水平方向的间距或者竖直方向的间距。
+
 to <strong>GridLayout</strong>: control both horizontal and vertiacl spacing. 控制水平方向和竖直方向的间距。
 
 ### marginHorizontal(int margin) and marginVertical(int margin)
