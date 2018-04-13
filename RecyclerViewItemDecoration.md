@@ -1,4 +1,4 @@
-It's a child class extends RecyclerView.ItemDecoration. No need to tell it,it will auto find the RecyclerView LayoutManager when it draws. Use <strong>RecyclerViewItemDecoration.Builder(Context).create()</strong> to new a ItemDecoration.
+It's a child class extends RecyclerView.ItemDecoration. No need to tell it,it will auto find the RecyclerView LayoutManager when it draws. Use <strong>RecyclerViewItemDecoration.Builder(Context).create()</strong> to new a ItemDecoration.  
 继承RecyclerView.ItemDecoration的子类。不要告诉它RecyclerView的布局方向。使用<strong>RecyclerViewItemDecoration.Builder(Context).create()</strong>的方式创建新的分割线。
 
 # Common Attribute
