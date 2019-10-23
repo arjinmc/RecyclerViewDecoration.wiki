@@ -1,3 +1,6 @@
+version 2.x add. v2.x版本加入.  
+version 4.x remove. v4.x版本删除.  
+
 It's a child class extends RecyclerViewItemDecoration. It just only use for spacing without any drawable.  
 继承RecyclerViewItemDecoration的一个子类。只是用来画空白的分割线。
 
